@@ -89,4 +89,39 @@ export const projects = [
     image: "", github: "", live: "",
   },
 
+{
+  id: "sterling-ca", name: "Sterling CA",
+  tagline: "Corporate website for a chartered accountancy firm",
+  description: "A multi-page, responsive website for a CA firm covering tax, audit and advisory services, with an interactive compliance checklist and a step-by-step consultation booking flow.",
+  problem: "CA firms often rely on static, text-heavy sites that don't explain services clearly or make it easy to start a conversation. Sterling CA presents services, process and team in a clear structure and lets clients book a consultation in a few guided steps.",
+  features: [
+    "Four-page responsive site (Home, About, Services, Contact) with client-side routing",
+    "Compliance Readiness Engine: pick an entity profile and get a tailored compliance checklist",
+    "Tabbed services (Direct Tax, GST, Audit, Business Setup, Virtual CFO) with deliverables, timelines and process steps",
+    "Multi-step consultation booking form with area-of-interest selection and regional liaison desks",
+    "Firm milestones timeline, clickable leadership profiles and booking FAQ accordion",
+  ],
+  stack: ["React.js", "Vite", "Tailwind CSS", "React Router"],
+  image: "public/sterling-ca.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
+},
+
+{
+  id: "techserve", name: "TechServe",
+  tagline: "Marketing website for a digital & IT services agency",
+  description: "A modern, fully responsive agency website built with Next.js that showcases web development, SEO and UI/UX services, with case studies, client testimonials and transparent pricing to turn visitors into leads.",
+  problem: "Many agency websites list services but don't build trust or guide visitors to take action. TechServe combines clear service pages, proof of results and a simple quote flow so a visitor can understand the offering and get in touch quickly.",
+  features: [
+    "Conversion-focused landing page with hero, key stats, client logos and clear \"Get a Quote\" calls to action",
+    "Six service cards (Web Development, SEO, UI/UX, Re-designing, Maintenance, Static Websites) linking to dedicated service pages",
+    "Case studies, client testimonials and a 4-step process section to build credibility",
+    "Technology overview and transparent pricing tiers",
+    "Dark, responsive UI with a services dropdown navigation",
+  ],
+  stack: ["Next.js", "React.js", "Tailwind CSS"],
+  image: "public/techserve.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
+},
+
+
+
+
 ];
