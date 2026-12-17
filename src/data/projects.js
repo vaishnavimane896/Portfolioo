@@ -11,7 +11,7 @@ export const projects = [
       "Node.js and Express REST APIs with MongoDB storage",
     ],
     stack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
-    image: "public/devspare.png", github: "https://github.com/vaishnavimane896/DevSphere-Frontend", live: "https://mydevsphere1.netlify.app/",
+    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506084/devspare_m0fyrn.png", github: "https://github.com/vaishnavimane896/DevSphere-Frontend", live: "https://mydevsphere1.netlify.app/",
   },
 
   {
@@ -25,7 +25,7 @@ export const projects = [
       "AI insights , Quick Summarization powered by Gemini API ",
     ],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
-    image: "public/excel-flow.png", github: "", live: "https://excel-anlytics.netlify.app/",
+    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506082/excel-flow_czqkwv.png", github: "", live: "https://excel-anlytics.netlify.app/",
   },
 
 
@@ -41,7 +41,7 @@ export const projects = [
       "Room, dining, event and gym management modules, Table and floor management.",
     ],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
-    image: "public/dineflow-image.png", github: "https://github.com/vaishnavimane896/hotel-frontend", live: "https://hoteldineflow.netlify.app/",
+    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506091/dineflow-image_zfkgpw.png", github: "https://github.com/vaishnavimane896/hotel-frontend", live: "https://hoteldineflow.netlify.app/",
   },
 
 
@@ -56,7 +56,7 @@ export const projects = [
      "Chat rooms and private messaging",
     ],
     stack: ["React.js", "Firebase"],
-    image: "public/quickchat.png", github: "https://github.com/vaishnavimane896/QuickChat", live: "https://vaishnavimane896.github.io/QuickChat/",
+    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506080/quickchat-project_bf73cz.png", github: "https://github.com/vaishnavimane896/QuickChat", live: "https://vaishnavimane896.github.io/QuickChat/",
   },
 
 
@@ -71,7 +71,7 @@ export const projects = [
      "Chat History and user profile management",
     ],
     stack: ["React.js", "Gemini API"],
-    image: "public/gemini.png", github: "https://github.com/vaishnavimane896/Gemini", live: "https://vaishnavimane896.github.io/Gemini/",
+    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506080/gemini-project_ammkj9.png", github: "https://github.com/vaishnavimane896/Gemini", live: "https://vaishnavimane896.github.io/Gemini/",
   },
 
 
@@ -102,7 +102,7 @@ export const projects = [
     "Firm milestones timeline, clickable leadership profiles and booking FAQ accordion",
   ],
   stack: ["React.js", "Vite", "Tailwind CSS", "React Router"],
-  image: "public/sterling-ca.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
+  image: "sterling-ca.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
 },
 
 {
@@ -118,7 +118,7 @@ export const projects = [
     "Dark, responsive UI with a services dropdown navigation",
   ],
   stack: ["Next.js", "React.js", "Tailwind CSS"],
-  image: "public/techserve.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
+  image: "techserve.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
 },
 
 

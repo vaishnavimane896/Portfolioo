@@ -8,7 +8,7 @@ import SectionHeading from "./ui/SectionHeading";
 
 function Preview({ project }) {
   return project.image ? (
-    <img src={project.image} alt={`${project.name} preview`} loading="lazy" className="size-full object-cover" />
+    <img src={import.meta.env.BASE_URL + project.image} alt={`${project.name} preview`} loading="lazy" className="size-full object-cover" />
   ) : (
     <div className="grid size-full place-items-center bg-bg2" role="img" aria-label={`${project.name} screenshot placeholder`}>
       <span className="text-5xl font-extrabold tracking-tighter text-white/10">{project.name.split(" ").map((w) => w[0]).join("").slice(0, 3)}</span>
