@@ -1,4 +1,4 @@
-// image: put screenshots in /public/projects and set e.g. "/projects/devsphere.png". github/live: "" hides the button.
+// image: Cloudinary/full URL ya public folder ka file name (e.g. "sterling-ca.png"). github/live: "" hides the button.
 export const projects = [
   {
     id: "devsphere", name: "Devsphere",
@@ -11,7 +11,7 @@ export const projects = [
       "Node.js and Express REST APIs with MongoDB storage",
     ],
     stack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
-    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506084/devspare_m0fyrn.png", github: "https://github.com/vaishnavimane896/DevSphere-Frontend", live: "https://mydevsphere1.netlify.app/",
+    image: "devspare.png", github: "https://github.com/vaishnavimane896/DevSphere-Frontend", live: "https://mydevsphere1.netlify.app/",
   },
 
   {
@@ -25,11 +25,10 @@ export const projects = [
       "AI insights , Quick Summarization powered by Gemini API ",
     ],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
-    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506082/excel-flow_czqkwv.png", github: "", live: "https://excel-anlytics.netlify.app/",
+    image: "excel-flow.png", github: "", live: "https://excel-anlytics.netlify.app/",
   },
 
-
-   {
+  {
     id: "DineFlow", name: "DineFlow",
     tagline: "Hotel management platform",
     description: "A React.js admin / owner / user dashboard covering room bookings, dining, events, gym and guest management.",
@@ -41,9 +40,8 @@ export const projects = [
       "Room, dining, event and gym management modules, Table and floor management.",
     ],
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
-    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506091/dineflow-image_zfkgpw.png", github: "https://github.com/vaishnavimane896/hotel-frontend", live: "https://hoteldineflow.netlify.app/",
+    image: "dineflow-image.png", github: "https://github.com/vaishnavimane896/hotel-frontend", live: "https://hoteldineflow.netlify.app/",
   },
-
 
   {
     id: "QuickChat", name: "QuickChat",
@@ -51,14 +49,13 @@ export const projects = [
     description: "A full-stack chat application with real-time messaging, user authentication and chat rooms.",
     problem: " People want to communicate in real-time with friends and colleagues. QuickChat provides a simple and efficient way to chat online.",
     features: [
-     "Real-time messaging with WebSocket",
-     "User authentication and authorization with JWT",
-     "Chat rooms and private messaging",
+      "Real-time messaging with WebSocket",
+      "User authentication and authorization with JWT",
+      "Chat rooms and private messaging",
     ],
     stack: ["React.js", "Firebase"],
-    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506080/quickchat-project_bf73cz.png", github: "https://github.com/vaishnavimane896/QuickChat", live: "https://vaishnavimane896.github.io/QuickChat/",
+    image: "quickchat.png", github: "https://github.com/vaishnavimane896/QuickChat", live: "https://vaishnavimane896.github.io/QuickChat/",
   },
-
 
   {
     id: "Gemini clone", name: "Gemini clone",
@@ -66,16 +63,15 @@ export const projects = [
     description: "A full-stack cryptocurrency exchange clone with real-time market data, user authentication and trading functionality.",
     problem: "People want to trade cryptocurrencies in real-time. Gemini clone provides a simple and efficient way to trade online.",
     features: [
-     "Real-time AI chat with Gemini API",
-     "User authentication and authorization with JWT",
-     "Chat History and user profile management",
+      "Real-time AI chat with Gemini API",
+      "User authentication and authorization with JWT",
+      "Chat History and user profile management",
     ],
     stack: ["React.js", "Gemini API"],
-    image: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506080/gemini-project_ammkj9.png", github: "https://github.com/vaishnavimane896/Gemini", live: "https://vaishnavimane896.github.io/Gemini/",
+    image: "gemini.png", github: "https://github.com/vaishnavimane896/Gemini", live: "https://vaishnavimane896.github.io/Gemini/",
   },
 
-
-    {
+  {
     id: "srss", name: "Smart Resource Sharing System",
     tagline: "Peer-to-peer rental backend",
     description: "A Spring Boot backend where users list, browse and rent items such as books, tools and electronics.",
@@ -89,39 +85,35 @@ export const projects = [
     image: "", github: "", live: "",
   },
 
-{
-  id: "sterling-ca", name: "Sterling CA",
-  tagline: "Corporate website for a chartered accountancy firm",
-  description: "A multi-page, responsive website for a CA firm covering tax, audit and advisory services, with an interactive compliance checklist and a step-by-step consultation booking flow.",
-  problem: "CA firms often rely on static, text-heavy sites that don't explain services clearly or make it easy to start a conversation. Sterling CA presents services, process and team in a clear structure and lets clients book a consultation in a few guided steps.",
-  features: [
-    "Four-page responsive site (Home, About, Services, Contact) with client-side routing",
-    "Compliance Readiness Engine: pick an entity profile and get a tailored compliance checklist",
-    "Tabbed services (Direct Tax, GST, Audit, Business Setup, Virtual CFO) with deliverables, timelines and process steps",
-    "Multi-step consultation booking form with area-of-interest selection and regional liaison desks",
-    "Firm milestones timeline, clickable leadership profiles and booking FAQ accordion",
-  ],
-  stack: ["React.js", "Vite", "Tailwind CSS", "React Router"],
-  image: "sterling-ca.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
-},
+  {
+    id: "sterling-ca", name: "Sterling CA",
+    tagline: "Corporate website for a chartered accountancy firm",
+    description: "A multi-page, responsive website for a CA firm covering tax, audit and advisory services, with an interactive compliance checklist and a step-by-step consultation booking flow.",
+    problem: "CA firms often rely on static, text-heavy sites that don't explain services clearly or make it easy to start a conversation. Sterling CA presents services, process and team in a clear structure and lets clients book a consultation in a few guided steps.",
+    features: [
+      "Four-page responsive site (Home, About, Services, Contact) with client-side routing",
+      "Compliance Readiness Engine: pick an entity profile and get a tailored compliance checklist",
+      "Tabbed services (Direct Tax, GST, Audit, Business Setup, Virtual CFO) with deliverables, timelines and process steps",
+      "Multi-step consultation booking form with area-of-interest selection and regional liaison desks",
+      "Firm milestones timeline, clickable leadership profiles and booking FAQ accordion",
+    ],
+    stack: ["React.js", "Vite", "Tailwind CSS", "React Router"],
+    image: "sterling-ca.png", github: "", live: "",
+  },
 
-{
-  id: "techserve", name: "TechServe",
-  tagline: "Marketing website for a digital & IT services agency",
-  description: "A modern, fully responsive agency website built with Next.js that showcases web development, SEO and UI/UX services, with case studies, client testimonials and transparent pricing to turn visitors into leads.",
-  problem: "Many agency websites list services but don't build trust or guide visitors to take action. TechServe combines clear service pages, proof of results and a simple quote flow so a visitor can understand the offering and get in touch quickly.",
-  features: [
-    "Conversion-focused landing page with hero, key stats, client logos and clear \"Get a Quote\" calls to action",
-    "Six service cards (Web Development, SEO, UI/UX, Re-designing, Maintenance, Static Websites) linking to dedicated service pages",
-    "Case studies, client testimonials and a 4-step process section to build credibility",
-    "Technology overview and transparent pricing tiers",
-    "Dark, responsive UI with a services dropdown navigation",
-  ],
-  stack: ["Next.js", "React.js", "Tailwind CSS"],
-  image: "techserve.png", github: "YOUR_GITHUB_LINK", live: "YOUR_LIVE_LINK",
-},
-
-
-
-
+  {
+    id: "techserve", name: "TechServe",
+    tagline: "Marketing website for a digital & IT services agency",
+    description: "A modern, fully responsive agency website built with Next.js that showcases web development, SEO and UI/UX services, with case studies, client testimonials and transparent pricing to turn visitors into leads.",
+    problem: "Many agency websites list services but don't build trust or guide visitors to take action. TechServe combines clear service pages, proof of results and a simple quote flow so a visitor can understand the offering and get in touch quickly.",
+    features: [
+      "Conversion-focused landing page with hero, key stats, client logos and clear \"Get a Quote\" calls to action",
+      "Six service cards (Web Development, SEO, UI/UX, Re-designing, Maintenance, Static Websites) linking to dedicated service pages",
+      "Case studies, client testimonials and a 4-step process section to build credibility",
+      "Technology overview and transparent pricing tiers",
+      "Dark, responsive UI with a services dropdown navigation",
+    ],
+    stack: ["Next.js", "React.js", "Tailwind CSS"],
+    image: "techserve.png", github: "", live: "",
+  },
 ];

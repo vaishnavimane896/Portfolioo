@@ -9,7 +9,7 @@ export const personal = {
   phone: "+91 9511707543",
   location: "Shivani, Maharashtra", // TODO: confirm
   resumeUrl: import.meta.env.BASE_URL + "Vaishnavi_Mane_Resume.pdf",
-  photo: "https://res.cloudinary.com/dpzobapgz/image/upload/v1797506083/vaishnavi-image_z4a5k9.jpg", // TODO: add your photo in public folder and update the path here
+  photo: "vaishnavi-image.jpg", // TODO: add your photo in public folder and update the path here
   github: "https://github.com/vaishnavimane896", // TODO: https://github.com/your-username
   linkedin: "https://www.linkedin.com/in/vaishnavi-mane-a36643397/", // TODO: https://linkedin.com/in/your-id
   portfolio: "https://vaishnavimane896.github.io/Portfolioo/",

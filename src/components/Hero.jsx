@@ -94,7 +94,7 @@ export default function Hero() {
           <div className="grid aspect-[4/4.4] place-items-center overflow-hidden rounded-2xl border border-line bg-bg2">
             {personal.photo ? (
               <img
-                src={import.meta.env.BASE_URL + personal.photo}
+                src={/^https?:\/\//.test(personal.photo) ? personal.photo : import.meta.env.BASE_URL + personal.photo}
                 alt={personal.name}
                 width="400"
                 height="440"
