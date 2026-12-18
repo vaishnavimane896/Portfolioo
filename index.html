@@ -6,6 +6,18 @@
     <title>Vaishnavi Mane | Full-Stack Developer</title>
     <meta name="description" content="Portfolio of Vaishnavi Mane, a full-stack developer working with MERN, Next.js and Java Spring Boot." />
     <meta name="theme-color" content="#111315" />
+    <script>
+      // Apply saved/system theme before first paint to avoid a flash
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", t);
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute("content", t === "light" ? "#fafaf7" : "#111315");
+        } catch (e) {}
+      })();
+    </script>
     <meta property="og:title" content="Vaishnavi Mane | Full-Stack Developer" />
     <meta property="og:description" content="MERN, Next.js and Spring Boot projects, skills and experience." />
     <meta property="og:type" content="website" />
@@ -13,8 +25,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/Portfolioo/assets/index-Dwg0B9pp.js"></script>
-    <link rel="stylesheet" crossorigin href="/Portfolioo/assets/index-CLHGb2U5.css">
+    <script type="module" crossorigin src="/Portfolioo/assets/index-BTwKA1GX.js"></script>
+    <link rel="stylesheet" crossorigin href="/Portfolioo/assets/index-BC0rX_v_.css">
   </head>
   <body>
     <div id="root"></div>
